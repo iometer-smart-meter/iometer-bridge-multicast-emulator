@@ -1,6 +1,6 @@
 [project]
 name = "iometer-emulator"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Emulator for IOmeter's UDP multicast reading/status messages"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -13,10 +13,16 @@ iometer-emulator = "iometer_emulator.cli:main"
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
+[tool.hatch.version]
+path = "src/iometer_emulator/__init__.py"
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/iometer_emulator"]
 
 [dependency-groups]
 dev = [
     "pytest>=8.0.0",
+]
+build = [
+    "pyinstaller>=6.11",
 ]

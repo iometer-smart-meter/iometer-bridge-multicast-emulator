@@ -110,3 +110,16 @@ socat UDP4-RECVFROM:8080,ip-add-membership=232.10.11.12:0.0.0.0,fork -
 ```bash
 uv run pytest
 ```
+
+## Building a Windows executable (optional)
+
+A standalone `iometer-emulator.exe` (no Python install required to run it)
+can be built with [PyInstaller](https://pyinstaller.org/) via `uv`:
+
+```powershell
+.\build.ps1
+```
+
+This produces `dist\iometer-emulator.exe`. See
+[`docs/User-Manual.md`](docs/User-Manual.md) for the end-user documentation
+that ships alongside the built executable.

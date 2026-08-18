@@ -8,6 +8,7 @@ import signal
 import sys
 import threading
 
+from . import __version__
 from .config import (
     DEFAULT_BRIDGE_VERSION,
     DEFAULT_CORE_VERSION,
@@ -39,6 +40,9 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="iometer-emulator",
         description="Emulates the UDP multicast messages sent by an IOmeter Bridge.",
+    )
+    parser.add_argument(
+        "--version", action="version", version=f"%(prog)s {__version__}"
     )
     parser.add_argument("--address", default=DEFAULT_MCAST_ADDR, help="multicast group address")
     parser.add_argument("--port", type=int, default=DEFAULT_MCAST_PORT, help="multicast UDP port")

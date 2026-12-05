@@ -129,5 +129,5 @@ coarse 1 kWh resolution (e.g. an actual 1234 Wh reads as 1000 Wh) instead of
 ## Verifying output
 
 Use the multicast receiver example from
-[`iometer-local-api-example/doc/api.md`](https://github.com/energy-smart-control/iometer-local-api-example/blob/develop/doc/api.md#receiving-multicast-messages)
+[`iometer-local-api-example/doc/api.md`](https://github.com/iometer-smart-meter/iometer-local-api-example/blob/develop/doc/api.md#receiving-multicast-messages)
 in a second window to confirm messages are being received.

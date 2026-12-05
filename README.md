@@ -6,7 +6,7 @@ A CLI tool that emulates the UDP multicast messages sent by a real
 developed and tested without physical hardware.
 
 The message schemas emulated here are documented in
-[`iometer-local-api-example/doc`](https://github.com/energy-smart-control/iometer-local-api-example/tree/develop/doc).
+[`iometer-local-api-example/doc`](https://github.com/iometer-smart-meter/iometer-local-api-example/tree/develop/doc).
 
 Runs on Windows, macOS, and Linux. Pure Python standard library — no
 third-party runtime dependencies.
@@ -98,7 +98,7 @@ coarse 1 kWh resolution (e.g. an actual 1234 Wh reads as 1000 Wh) instead of
 ## Verifying output
 
 Use the multicast receiver example from
-[`iometer-local-api-example/doc/api.md`](https://github.com/energy-smart-control/iometer-local-api-example/blob/develop/doc/api.md#receiving-multicast-messages)
+[`iometer-local-api-example/doc/api.md`](https://github.com/iometer-smart-meter/iometer-local-api-example/blob/develop/doc/api.md#receiving-multicast-messages)
 in a second terminal, or:
 
 ```bash
